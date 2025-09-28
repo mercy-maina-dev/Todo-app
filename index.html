@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <div class="todo-app">
+      <h2>
+        To-Do List App
+        <img src="images/icons.jpg" alt="To-Do Icon" />
+      </h2>
+
+      <div class="row">
+        <input type="text" id="input-box" placeholder="Add a new task!" />
+        <button onclick="addTask()">Add</button>
+      </div>
+      <ul id="list-container"></ul>
+      <div class="task-controls">
+        <p id="task-counter">0 / 0 tasks done</p>
+
+        <div class="filters">
+          <button onclick="setFilter('all')" class="filter-btn active">All</button>
+          <button onclick="setFilter('active')" class="filter-btn">Active</button>
+          <button onclick="setFilter('completed')" class="filter-btn">Completed</button>
+          <button onclick="clearCompleted()" class="filter-btn">Clear Completed</button>
+        </div>
+      </div>
+      <button onclick="toggleHistory()" class="history-toggle-btn">📜 View History</button>
+      <div id="history-panel" class="history-panel" style="display:none;">
+        <h3>Task History</h3>
+        <ul id="history-list"></ul>
+        <button onclick="clearHistoryLog()">🗑️ Clear History</button>
+        <button onclick="toggleHistory()">✖ Close</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

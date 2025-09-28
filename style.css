@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: 
+    linear-gradient(135deg, rgba(215, 48, 209, 0.6), rgba(78, 8, 95, 0.6)),
+    url("images/notebook.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 10px;
+}
+
+.todo-app {
+  width: 100%;
+  max-width: 540px;
+  background: #fff;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.todo-app h2 {
+  color: #002765;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.todo-app h2 img {
+  width: 30px;
+  margin-left: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #5c547b;
+  border-radius: 30px;
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px;
+  font-weight: 400;
+  font-size: 14px;
+  color: #fff;
+}
+
+button {
+  border: none;
+  outline: none;
+  padding: 16px 50px;
+  background: #ff5945;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 40px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e04634;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul#list-container li {
+  position: relative; 
+  padding: 12px 40px 12px 50px;
+  font-size: 17px;
+  cursor: pointer;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ul li::before {
+  content: '';
+  position: absolute;
+  height: 28px;
+  width: 28px;
+  border-radius: 50%;
+  background-image: url(images/pria.jpg);
+  background-size: cover;
+  background-position: center;
+  top: 12px;
+  left: 8px;
+}
+
+ul#list-container li.checked .task-text {
+  text-decoration: line-through;
+  color: #d730d1;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #ff5945;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 8px;
+  transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+  color: #d730d1;
+}
+
+.task-controls {
+  margin-top: 20px;
+  text-align: center;
+}
+
+#task-counter {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background: #eee;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  background: #ff5945;
+  color: rgb(255, 255, 255);
+}
+
+.filter-btn.active {
+  background: #ff5945;
+  color: white;
+}
+
+.history-toggle-btn {
+  margin-top: 15px;
+  background: #4e085f;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+.history-panel {
+  margin-top: 20px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 15px 20px;
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+}
+
+.history-panel h3 {
+  margin-bottom: 10px;
+}
+
+.history-panel ul {
+  max-height: 200px;
+  overflow-y: auto;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.history-panel ul li {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.history-panel button {
+  background: #ff5945;
+  margin-right: 10px;
+}
+
+.history-panel button:hover {
+  background: #e04634;
+}
